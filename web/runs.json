@@ -1,0 +1,311 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+  "cpu_threads": 4,
+  "cases": [
+    {
+      "lang": "en",
+      "question": "Egypt internet use 2024",
+      "report": {
+        "evidence": [
+          {
+            "country": "EGY",
+            "metric": "internet",
+            "year": 2024,
+            "value": 74.64839935,
+            "id": "EGY:internet:2024",
+            "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=EG",
+            "unit": "% of population",
+            "provider": "ITU",
+            "updated": "2026-12-16"
+          }
+        ],
+        "delta_pp": null,
+        "status": "observed",
+        "steps": [
+          "extract_entities",
+          "check_scope",
+          "route_topic",
+          "retrieve"
+        ],
+        "route_score": 0.96715
+      },
+      "result": {
+        "mode": "constrained_qwen",
+        "text": "Individuals using the Internet in Egypt (2024): 74.65% [1].",
+        "generated_tokens": 23
+      },
+      "ms": 11082
+    },
+    {
+      "lang": "ar",
+      "question": "استخدام الإنترنت في مصر ٢٠٢٤",
+      "report": {
+        "evidence": [
+          {
+            "country": "EGY",
+            "metric": "internet",
+            "year": 2024,
+            "value": 74.64839935,
+            "id": "EGY:internet:2024",
+            "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=EG",
+            "unit": "% of population",
+            "provider": "ITU",
+            "updated": "2026-12-16"
+          }
+        ],
+        "delta_pp": null,
+        "status": "observed",
+        "steps": [
+          "extract_entities",
+          "check_scope",
+          "route_topic",
+          "retrieve"
+        ],
+        "route_score": 0.95216
+      },
+      "result": {
+        "mode": "constrained_qwen",
+        "text": "الأفراد المستخدمون للإنترنت في مصر عام 2024: 74.65% [1].",
+        "generated_tokens": 29
+      },
+      "ms": 8630
+    },
+    {
+      "lang": "ar",
+      "question": "الكهرباء في مصر وكينيا 2020",
+      "report": {
+        "evidence": [
+          {
+            "country": "EGY",
+            "metric": "electricity",
+            "year": 2020,
+            "value": 100,
+            "id": "EGY:electricity:2020",
+            "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=EG",
+            "unit": "% of population",
+            "provider": "World Bank and partners",
+            "updated": "2026-12-16"
+          },
+          {
+            "country": "KEN",
+            "metric": "electricity",
+            "year": 2020,
+            "value": 71.5,
+            "id": "KEN:electricity:2020",
+            "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KE",
+            "unit": "% of population",
+            "provider": "World Bank and partners",
+            "updated": "2026-12-16"
+          }
+        ],
+        "delta_pp": -28.5,
+        "status": "observed",
+        "steps": [
+          "extract_entities",
+          "check_scope",
+          "route_topic",
+          "retrieve",
+          "subtract"
+        ],
+        "route_score": 0.98166
+      },
+      "result": {
+        "mode": "constrained_qwen",
+        "text": "الحصول على الكهرباء في مصر عام 2020: 100.00% [1]. الحصول على الكهرباء في كينيا عام 2020: 71.50% [2]. الفرق بين القيمة الثانية والأولى: -28.50 نقطة مئوية [1][2].",
+        "generated_tokens": 80
+      },
+      "ms": 23372
+    },
+    {
+      "lang": "en",
+      "question": "Jordan and Morocco sanitation coverage 2021",
+      "report": {
+        "evidence": [
+          {
+            "country": "JOR",
+            "metric": "sanitation",
+            "year": 2021,
+            "value": 96.7318948068054,
+            "id": "JOR:sanitation:2021",
+            "url": "https://data.worldbank.org/indicator/SH.STA.BASS.ZS?locations=JO",
+            "unit": "% of population",
+            "provider": "WHO / UNICEF JMP",
+            "updated": "2026-12-16"
+          },
+          {
+            "country": "MAR",
+            "metric": "sanitation",
+            "year": 2021,
+            "value": 87.3836441048483,
+            "id": "MAR:sanitation:2021",
+            "url": "https://data.worldbank.org/indicator/SH.STA.BASS.ZS?locations=MA",
+            "unit": "% of population",
+            "provider": "WHO / UNICEF JMP",
+            "updated": "2026-12-16"
+          }
+        ],
+        "delta_pp": -9.35,
+        "status": "observed",
+        "steps": [
+          "extract_entities",
+          "check_scope",
+          "route_topic",
+          "retrieve",
+          "subtract"
+        ],
+        "route_score": 0.92995
+      },
+      "result": {
+        "mode": "constrained_qwen",
+        "text": "At least basic sanitation services in Jordan (2021): 96.73% [1]. At least basic sanitation services in Morocco (2021): 87.38% [2]. Second minus first: -9.35 percentage points [1][2].",
+        "generated_tokens": 62
+      },
+      "ms": 13594
+    },
+    {
+      "lang": "ar",
+      "question": "مياه الشرب في مصر 2010 و 2024",
+      "report": {
+        "evidence": [
+          {
+            "country": "EGY",
+            "metric": "water",
+            "year": 2010,
+            "value": 98.2848591599105,
+            "id": "EGY:water:2010",
+            "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=EG",
+            "unit": "% of population",
+            "provider": "WHO / UNICEF JMP",
+            "updated": "2026-12-16"
+          },
+          {
+            "country": "EGY",
+            "metric": "water",
+            "year": 2024,
+            "value": 97.2982426280194,
+            "id": "EGY:water:2024",
+            "url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=EG",
+            "unit": "% of population",
+            "provider": "WHO / UNICEF JMP",
+            "updated": "2026-12-16"
+          }
+        ],
+        "delta_pp": -0.99,
+        "status": "observed",
+        "steps": [
+          "extract_entities",
+          "check_scope",
+          "route_topic",
+          "retrieve",
+          "subtract"
+        ],
+        "route_score": 0.98441
+      },
+      "result": {
+        "mode": "constrained_qwen",
+        "text": "خدمات مياه الشرب الأساسية على الأقل في مصر عام 2010: 98.28% [1]. خدمات مياه الشرب الأساسية على الأقل في مصر عام 2024: 97.30% [2]. الفرق بين القيمة الثانية والأولى: -0.99 نقطة مئوية [1][2].",
+        "generated_tokens": 82
+      },
+      "ms": 13407
+    },
+    {
+      "lang": "en",
+      "question": "Internet usage in India 2012 and 2024",
+      "report": {
+        "evidence": [
+          {
+            "country": "IND",
+            "metric": "internet",
+            "year": 2012,
+            "value": 11.10000038,
+            "id": "IND:internet:2012",
+            "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IN",
+            "unit": "% of population",
+            "provider": "ITU",
+            "updated": "2026-12-16"
+          },
+          {
+            "country": "IND",
+            "metric": "internet",
+            "year": 2024,
+            "value": 64.9434967,
+            "id": "IND:internet:2024",
+            "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IN",
+            "unit": "% of population",
+            "provider": "ITU",
+            "updated": "2026-12-16"
+          }
+        ],
+        "delta_pp": 53.84,
+        "status": "observed",
+        "steps": [
+          "extract_entities",
+          "check_scope",
+          "route_topic",
+          "retrieve",
+          "subtract"
+        ],
+        "route_score": 0.92802
+      },
+      "result": {
+        "mode": "constrained_qwen",
+        "text": "Individuals using the Internet in India (2012): 11.10% [1]. Individuals using the Internet in India (2024): 64.94% [2]. Second minus first: +53.84 percentage points [1][2].",
+        "generated_tokens": 62
+      },
+      "ms": 16172
+    },
+    {
+      "lang": "en",
+      "question": "Tunisia internet 2022",
+      "report": {
+        "evidence": [
+          {
+            "country": "TUN",
+            "metric": "internet",
+            "year": 2022,
+            "value": null,
+            "id": "TUN:internet:2022",
+            "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TN",
+            "unit": "% of population",
+            "provider": "ITU",
+            "updated": "2026-12-16"
+          }
+        ],
+        "delta_pp": null,
+        "status": "missing",
+        "steps": [
+          "extract_entities",
+          "check_scope",
+          "route_topic",
+          "retrieve"
+        ],
+        "route_score": 0.96181
+      },
+      "result": {
+        "mode": "no_generation",
+        "text": null
+      },
+      "ms": 0
+    },
+    {
+      "lang": "ar",
+      "question": "سعر الدولار في مصر ٢٠٢٠",
+      "report": {
+        "status": "abstain",
+        "reason": "Only population shares are covered",
+        "steps": [
+          "extract_entities",
+          "check_scope"
+        ],
+        "evidence": [],
+        "delta_pp": null
+      },
+      "result": {
+        "mode": "no_generation",
+        "text": null
+      },
+      "ms": 0
+    }
+  ]
+}
