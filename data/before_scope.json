@@ -1,0 +1,102 @@
+[
+  {
+    "q": "Egypt internet price 2024",
+    "expected": false,
+    "accepted": true
+  },
+  {
+    "q": "electricity outages in Jordan 2019",
+    "expected": false,
+    "accepted": true
+  },
+  {
+    "q": "water quality Egypt 2017",
+    "expected": false,
+    "accepted": false
+  },
+  {
+    "q": "sanitation costs in Kenya 2018",
+    "expected": false,
+    "accepted": true
+  },
+  {
+    "q": "internet users in Cairo 2023",
+    "expected": false,
+    "accepted": false
+  },
+  {
+    "q": "electricity in Egypt and France 2024",
+    "expected": false,
+    "accepted": true
+  },
+  {
+    "q": "سعر الكهرباء في مصر ٢٠٢٣",
+    "expected": false,
+    "accepted": true
+  },
+  {
+    "q": "سرعة النت في مصر 2024",
+    "expected": false,
+    "accepted": true
+  },
+  {
+    "q": "جودة مياه الشرب في تونس 2020",
+    "expected": false,
+    "accepted": true
+  },
+  {
+    "q": "انقطاع الكهرباء في العراق 2022",
+    "expected": false,
+    "accepted": true
+  },
+  {
+    "q": "كام فاتورة المياه في مصر 2021",
+    "expected": false,
+    "accepted": true
+  },
+  {
+    "q": "الصرف الصحي في مصر والكهرباء 2020",
+    "expected": false,
+    "accepted": false
+  },
+  {
+    "q": "Egypt internet from 2022 to 2024",
+    "expected": true,
+    "accepted": true
+  },
+  {
+    "q": "power access India 2019",
+    "expected": true,
+    "accepted": true
+  },
+  {
+    "q": "basic water Kenya 2020",
+    "expected": true,
+    "accepted": true
+  },
+  {
+    "q": "Jordan internet use 2024",
+    "expected": true,
+    "accepted": true
+  },
+  {
+    "q": "مياه الشرب في كينيا 2021",
+    "expected": true,
+    "accepted": true
+  },
+  {
+    "q": "الكهربا في مصر ٢٠٢٤",
+    "expected": true,
+    "accepted": true
+  },
+  {
+    "q": "الصرف الصحي في مصر 2018",
+    "expected": true,
+    "accepted": true
+  },
+  {
+    "q": "استخدام النت في الأردن ٢٠١٥",
+    "expected": true,
+    "accepted": true
+  }
+]
