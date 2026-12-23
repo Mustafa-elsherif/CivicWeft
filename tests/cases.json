@@ -1,0 +1,453 @@
+[
+  {
+    "q": "Egypt internet use in 2024",
+    "score": 0.9671489119876869,
+    "status": "observed",
+    "ids": [
+      "EGY:internet:2024"
+    ]
+  },
+  {
+    "q": "Internet penetration in Tunisia 2022",
+    "score": 0.9163747791429898,
+    "status": "missing",
+    "ids": [
+      "TUN:internet:2022"
+    ]
+  },
+  {
+    "q": "Jordan versus Morocco online population 2020",
+    "score": 0.8260058856020743,
+    "status": "observed",
+    "ids": [
+      "JOR:internet:2020",
+      "MAR:internet:2020"
+    ]
+  },
+  {
+    "q": "Latest web connectivity Kenya",
+    "score": 0.7962672234082495,
+    "status": "observed",
+    "ids": [
+      "KEN:internet:2024"
+    ]
+  },
+  {
+    "q": "Egypt electricity coverage in 2020",
+    "score": 0.9281846742752061,
+    "status": "observed",
+    "ids": [
+      "EGY:electricity:2020"
+    ]
+  },
+  {
+    "q": "Compare electric power in Brazil and India 2021",
+    "score": 0.9753855244283383,
+    "status": "observed",
+    "ids": [
+      "BRA:electricity:2021",
+      "IND:electricity:2021"
+    ]
+  },
+  {
+    "q": "Electrification in Jordan in 2012 and 2024",
+    "score": 0.8940162995720212,
+    "status": "observed",
+    "ids": [
+      "JOR:electricity:2012",
+      "JOR:electricity:2024"
+    ]
+  },
+  {
+    "q": "Latest power access Sudan",
+    "score": 0.7900759368138077,
+    "status": "observed",
+    "ids": [
+      "SDN:electricity:2024"
+    ]
+  },
+  {
+    "q": "Water access rates for Kenya 2014",
+    "score": 0.8561182359739676,
+    "status": "observed",
+    "ids": [
+      "KEN:water:2014"
+    ]
+  },
+  {
+    "q": "How many people use drinking water services in Egypt 2020",
+    "score": 0.9133893380647515,
+    "status": "observed",
+    "ids": [
+      "EGY:water:2020"
+    ]
+  },
+  {
+    "q": "Lebanon and Iraq basic water service 2019",
+    "score": 0.9381950164051315,
+    "status": "observed",
+    "ids": [
+      "LBN:water:2019",
+      "IRQ:water:2019"
+    ]
+  },
+  {
+    "q": "Latest water supply Pakistan",
+    "score": 0.8933594449250527,
+    "status": "observed",
+    "ids": [
+      "PAK:water:2024"
+    ]
+  },
+  {
+    "q": "Sanitation in India 2012",
+    "score": 0.968559246935379,
+    "status": "observed",
+    "ids": [
+      "IND:sanitation:2012"
+    ]
+  },
+  {
+    "q": "Sanitation coverage in Iraq and Jordan 2024",
+    "score": 0.9299474627313893,
+    "status": "observed",
+    "ids": [
+      "IRQ:sanitation:2024",
+      "JOR:sanitation:2024"
+    ]
+  },
+  {
+    "q": "Basic toilet facilities Tunisia 2017",
+    "score": 0.8435953681457471,
+    "status": "observed",
+    "ids": [
+      "TUN:sanitation:2017"
+    ]
+  },
+  {
+    "q": "Latest sanitary services Brazil",
+    "score": 0.8733880717196099,
+    "status": "observed",
+    "ids": [
+      "BRA:sanitation:2024"
+    ]
+  },
+  {
+    "q": "Egypt housing market 2019",
+    "score": 0.6871096212501296,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "Literacy rates in India 2012",
+    "score": 0.4782519596445807,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "Youth jobs in Kenya 2020",
+    "score": 0.6455400379536012,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "Inflation in Egypt 2024",
+    "score": 0.41308109325685677,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "استخدام الإنترنت في مصر ٢٠٢٤",
+    "score": 0.9521630520147526,
+    "status": "observed",
+    "ids": [
+      "EGY:internet:2024"
+    ]
+  },
+  {
+    "q": "كام نسبة مستخدمي النت في المغرب عام 2020",
+    "score": 0.9143087210575087,
+    "status": "observed",
+    "ids": [
+      "MAR:internet:2020"
+    ]
+  },
+  {
+    "q": "نسبة الانترنت في تونس ومصر 2023",
+    "score": 0.89386295313028,
+    "status": "missing",
+    "ids": [
+      "TUN:internet:2023",
+      "EGY:internet:2023"
+    ]
+  },
+  {
+    "q": "احدث اتصال رقمي في العراق",
+    "score": 0.6956317730459025,
+    "status": "observed",
+    "ids": [
+      "IRQ:internet:2024"
+    ]
+  },
+  {
+    "q": "تغطية الكهرباء في مصر 2020",
+    "score": 0.9541390995712147,
+    "status": "observed",
+    "ids": [
+      "EGY:electricity:2020"
+    ]
+  },
+  {
+    "q": "نسبة الكهرباء في الأردن والمغرب ٢٠٢٢",
+    "score": 0.9472900961001116,
+    "status": "observed",
+    "ids": [
+      "JOR:electricity:2022",
+      "MAR:electricity:2022"
+    ]
+  },
+  {
+    "q": "الكهربا في الهند 2011 و 2020",
+    "score": 0.9631031792038788,
+    "status": "observed",
+    "ids": [
+      "IND:electricity:2011",
+      "IND:electricity:2020"
+    ]
+  },
+  {
+    "q": "اخر بيانات التيار الكهربائي في السودان",
+    "score": 0.9833317832525394,
+    "status": "observed",
+    "ids": [
+      "SDN:electricity:2024"
+    ]
+  },
+  {
+    "q": "مياه الشرب في مصر 2021",
+    "score": 0.9844117785693706,
+    "status": "observed",
+    "ids": [
+      "EGY:water:2021"
+    ]
+  },
+  {
+    "q": "وصول المياه في كينيا وإثيوبيا 2018",
+    "score": 0.9334822812549428,
+    "status": "observed",
+    "ids": [
+      "KEN:water:2018",
+      "ETH:water:2018"
+    ]
+  },
+  {
+    "q": "خدمة المياه في المغرب عام 2016",
+    "score": 0.9204697921794174,
+    "status": "observed",
+    "ids": [
+      "MAR:water:2016"
+    ]
+  },
+  {
+    "q": "أحدث نسبة مية الشرب في لبنان",
+    "score": 0.8241037166917681,
+    "status": "observed",
+    "ids": [
+      "LBN:water:2024"
+    ]
+  },
+  {
+    "q": "الصرف الصحي في العراق 2017",
+    "score": 0.9748355227444401,
+    "status": "observed",
+    "ids": [
+      "IRQ:sanitation:2017"
+    ]
+  },
+  {
+    "q": "خدمات الصرف في مصر وتونس 2019",
+    "score": 0.9025130165754827,
+    "status": "observed",
+    "ids": [
+      "EGY:sanitation:2019",
+      "TUN:sanitation:2019"
+    ]
+  },
+  {
+    "q": "نسبة الصرف الصحي في البرازيل 2014",
+    "score": 0.9496657962599729,
+    "status": "observed",
+    "ids": [
+      "BRA:sanitation:2014"
+    ]
+  },
+  {
+    "q": "احدث مرافق الصرف في كينيا",
+    "score": 0.8614220691519644,
+    "status": "observed",
+    "ids": [
+      "KEN:sanitation:2024"
+    ]
+  },
+  {
+    "q": "كأس العالم في البرازيل 2014",
+    "score": 0.6051365640039243,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "كام سعر الطعام في مصر 2024",
+    "score": 0.5675902606451269,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "الجامعات في الأردن 2019",
+    "score": 0.5676334714422558,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "متوسط الدخل في مصر 2020",
+    "score": 0.6550230895335499,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "Egypt internet price 2024",
+    "score": 0.8380037105391367,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "electricity outages in Jordan 2019",
+    "score": 0.9537316309817382,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "water quality Egypt 2017",
+    "score": 0.5831669123833633,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "sanitation costs in Kenya 2018",
+    "score": 0.8837653032022611,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "internet users in Cairo 2023",
+    "score": 0.9766048275844523,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "electricity in Egypt and France 2024",
+    "score": 0.9458013065818993,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "سعر الكهرباء في مصر ٢٠٢٣",
+    "score": 0.9727138835192913,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "سرعة النت في مصر 2024",
+    "score": 0.7053318653221619,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "جودة مياه الشرب في تونس 2020",
+    "score": 0.9323021322051477,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "انقطاع الكهرباء في العراق 2022",
+    "score": 0.9816566827882985,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "كام فاتورة المياه في مصر 2021",
+    "score": 0.9335594140391799,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "الصرف الصحي في مصر والكهرباء 2020",
+    "score": 0.5338123827315002,
+    "status": "abstain",
+    "ids": []
+  },
+  {
+    "q": "Egypt internet from 2022 to 2024",
+    "score": 0.9618144505728278,
+    "status": "observed",
+    "ids": [
+      "EGY:internet:2022",
+      "EGY:internet:2024"
+    ]
+  },
+  {
+    "q": "power access India 2019",
+    "score": 0.8146454943334911,
+    "status": "observed",
+    "ids": [
+      "IND:electricity:2019"
+    ]
+  },
+  {
+    "q": "basic water Kenya 2020",
+    "score": 0.9315058823078961,
+    "status": "observed",
+    "ids": [
+      "KEN:water:2020"
+    ]
+  },
+  {
+    "q": "Jordan internet use 2024",
+    "score": 0.9671489119876869,
+    "status": "observed",
+    "ids": [
+      "JOR:internet:2024"
+    ]
+  },
+  {
+    "q": "مياه الشرب في كينيا 2021",
+    "score": 0.9844117785693706,
+    "status": "observed",
+    "ids": [
+      "KEN:water:2021"
+    ]
+  },
+  {
+    "q": "الكهربا في مصر ٢٠٢٤",
+    "score": 0.9770956604804559,
+    "status": "observed",
+    "ids": [
+      "EGY:electricity:2024"
+    ]
+  },
+  {
+    "q": "الصرف الصحي في مصر 2018",
+    "score": 0.9748355227444401,
+    "status": "observed",
+    "ids": [
+      "EGY:sanitation:2018"
+    ]
+  },
+  {
+    "q": "استخدام النت في الأردن ٢٠١٥",
+    "score": 0.8459816593268827,
+    "status": "observed",
+    "ids": [
+      "JOR:internet:2015"
+    ]
+  }
+]
