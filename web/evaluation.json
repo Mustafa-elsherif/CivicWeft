@@ -1,0 +1,258 @@
+{
+  "summary": {
+    "ar": {
+      "count": 20,
+      "correct": 20,
+      "false_accept": 0,
+      "false_refusal": 0
+    },
+    "en": {
+      "count": 20,
+      "correct": 20,
+      "false_accept": 0,
+      "false_refusal": 0
+    }
+  },
+  "rows": [
+    {
+      "q": "Egypt internet use in 2024",
+      "expected": "internet",
+      "predicted": "internet",
+      "status": "observed"
+    },
+    {
+      "q": "Internet penetration in Tunisia 2022",
+      "expected": "internet",
+      "predicted": "internet",
+      "status": "missing"
+    },
+    {
+      "q": "Jordan versus Morocco online population 2020",
+      "expected": "internet",
+      "predicted": "internet",
+      "status": "observed"
+    },
+    {
+      "q": "Latest web connectivity Kenya",
+      "expected": "internet",
+      "predicted": "internet",
+      "status": "observed"
+    },
+    {
+      "q": "Egypt electricity coverage in 2020",
+      "expected": "electricity",
+      "predicted": "electricity",
+      "status": "observed"
+    },
+    {
+      "q": "Compare electric power in Brazil and India 2021",
+      "expected": "electricity",
+      "predicted": "electricity",
+      "status": "observed"
+    },
+    {
+      "q": "Electrification in Jordan in 2012 and 2024",
+      "expected": "electricity",
+      "predicted": "electricity",
+      "status": "observed"
+    },
+    {
+      "q": "Latest power access Sudan",
+      "expected": "electricity",
+      "predicted": "electricity",
+      "status": "observed"
+    },
+    {
+      "q": "Water access rates for Kenya 2014",
+      "expected": "water",
+      "predicted": "water",
+      "status": "observed"
+    },
+    {
+      "q": "How many people use drinking water services in Egypt 2020",
+      "expected": "water",
+      "predicted": "water",
+      "status": "observed"
+    },
+    {
+      "q": "Lebanon and Iraq basic water service 2019",
+      "expected": "water",
+      "predicted": "water",
+      "status": "observed"
+    },
+    {
+      "q": "Latest water supply Pakistan",
+      "expected": "water",
+      "predicted": "water",
+      "status": "observed"
+    },
+    {
+      "q": "Sanitation in India 2012",
+      "expected": "sanitation",
+      "predicted": "sanitation",
+      "status": "observed"
+    },
+    {
+      "q": "Sanitation coverage in Iraq and Jordan 2024",
+      "expected": "sanitation",
+      "predicted": "sanitation",
+      "status": "observed"
+    },
+    {
+      "q": "Basic toilet facilities Tunisia 2017",
+      "expected": "sanitation",
+      "predicted": "sanitation",
+      "status": "observed"
+    },
+    {
+      "q": "Latest sanitary services Brazil",
+      "expected": "sanitation",
+      "predicted": "sanitation",
+      "status": "observed"
+    },
+    {
+      "q": "Egypt housing market 2019",
+      "expected": "other",
+      "predicted": "other",
+      "status": "abstain"
+    },
+    {
+      "q": "Literacy rates in India 2012",
+      "expected": "other",
+      "predicted": "other",
+      "status": "abstain"
+    },
+    {
+      "q": "Youth jobs in Kenya 2020",
+      "expected": "other",
+      "predicted": "other",
+      "status": "abstain"
+    },
+    {
+      "q": "Inflation in Egypt 2024",
+      "expected": "other",
+      "predicted": "other",
+      "status": "abstain"
+    },
+    {
+      "q": "استخدام الإنترنت في مصر ٢٠٢٤",
+      "expected": "internet",
+      "predicted": "internet",
+      "status": "observed"
+    },
+    {
+      "q": "كام نسبة مستخدمي النت في المغرب عام 2020",
+      "expected": "internet",
+      "predicted": "internet",
+      "status": "observed"
+    },
+    {
+      "q": "نسبة الانترنت في تونس ومصر 2023",
+      "expected": "internet",
+      "predicted": "internet",
+      "status": "missing"
+    },
+    {
+      "q": "احدث اتصال رقمي في العراق",
+      "expected": "internet",
+      "predicted": "internet",
+      "status": "observed"
+    },
+    {
+      "q": "تغطية الكهرباء في مصر 2020",
+      "expected": "electricity",
+      "predicted": "electricity",
+      "status": "observed"
+    },
+    {
+      "q": "نسبة الكهرباء في الأردن والمغرب ٢٠٢٢",
+      "expected": "electricity",
+      "predicted": "electricity",
+      "status": "observed"
+    },
+    {
+      "q": "الكهربا في الهند 2011 و 2020",
+      "expected": "electricity",
+      "predicted": "electricity",
+      "status": "observed"
+    },
+    {
+      "q": "اخر بيانات التيار الكهربائي في السودان",
+      "expected": "electricity",
+      "predicted": "electricity",
+      "status": "observed"
+    },
+    {
+      "q": "مياه الشرب في مصر 2021",
+      "expected": "water",
+      "predicted": "water",
+      "status": "observed"
+    },
+    {
+      "q": "وصول المياه في كينيا وإثيوبيا 2018",
+      "expected": "water",
+      "predicted": "water",
+      "status": "observed"
+    },
+    {
+      "q": "خدمة المياه في المغرب عام 2016",
+      "expected": "water",
+      "predicted": "water",
+      "status": "observed"
+    },
+    {
+      "q": "أحدث نسبة مية الشرب في لبنان",
+      "expected": "water",
+      "predicted": "water",
+      "status": "observed"
+    },
+    {
+      "q": "الصرف الصحي في العراق 2017",
+      "expected": "sanitation",
+      "predicted": "sanitation",
+      "status": "observed"
+    },
+    {
+      "q": "خدمات الصرف في مصر وتونس 2019",
+      "expected": "sanitation",
+      "predicted": "sanitation",
+      "status": "observed"
+    },
+    {
+      "q": "نسبة الصرف الصحي في البرازيل 2014",
+      "expected": "sanitation",
+      "predicted": "sanitation",
+      "status": "observed"
+    },
+    {
+      "q": "احدث مرافق الصرف في كينيا",
+      "expected": "sanitation",
+      "predicted": "sanitation",
+      "status": "observed"
+    },
+    {
+      "q": "كأس العالم في البرازيل 2014",
+      "expected": "other",
+      "predicted": "other",
+      "status": "abstain"
+    },
+    {
+      "q": "كام سعر الطعام في مصر 2024",
+      "expected": "other",
+      "predicted": "other",
+      "status": "abstain"
+    },
+    {
+      "q": "الجامعات في الأردن 2019",
+      "expected": "other",
+      "predicted": "other",
+      "status": "abstain"
+    },
+    {
+      "q": "متوسط الدخل في مصر 2020",
+      "expected": "other",
+      "predicted": "other",
+      "status": "abstain"
+    }
+  ]
+}
