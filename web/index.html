@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self'">
+<title>CivicWeft · مؤشرات الخدمات</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><header><div class="bar wrap"><b dir="ltr"><span>◩</span> CivicWeft</b>
+<nav><a id="repo" href="https://github.com/Mustafa-elsherif/CivicWeft">GitHub</a><button id="lang">English</button></nav></div></header>
+<main class="wrap">
+<h1 id="headline">قارن الوصول إلى الخدمات</h1><p id="lead"></p>
+<form><input dir="auto" type="search" id="q" maxlength="300" required><button id="go"></button></form>
+<div id="suggestions"></div>
+<div class="layout">
+<div><article><div class="line"><h2 id="topic"></h2><small dir="ltr">2010 – 2024</small></div><div id="stats" role="status"></div>
+<div id="plot"><div class="scroll"><svg id="chart" dir="ltr" viewBox="0 0 780 306" role="img"></svg></div>
+<div class="line" id="legend"></div><p id="caution"></p>
+<details><summary id="numbers"></summary><table id="grid"></table></details></div>
+</article>
+<article id="llm"><h2 id="generation"></h2><p id="explain"></p><select id="cases"></select><blockquote id="text" dir="auto"></blockquote><small id="latency"></small></article></div>
+<div><aside><h2 id="filter"></h2><div id="controls"></div><button id="compare"></button></aside>
+<aside><h2 id="evidence"></h2><div id="citations"></div><a id="audit" href="coverage.csv" download></a></aside>
+<aside><h2 id="quality"></h2><p id="limitations"></p><a id="methods" href="https://github.com/Mustafa-elsherif/CivicWeft/blob/main/docs/EVALUATION.md"></a></aside></div>
+</div>
+<footer class="line">Mustafa ElSherif<a id="service" href="https://github.com/Mustafa-elsherif/CivicWeft/blob/main/SERVICES.md"></a><a href="https://data.worldbank.org/">World Bank · CC BY 4.0</a></footer>
+</main>
+<script type="module" src="app.mjs"></script></body></html>
