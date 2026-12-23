@@ -1,4 +1,5 @@
 """Bounded question planner. No generated commands or network tools."""
+from .scope import enforce
 from .entities import entities
 from .route import route
 from .compare import comparison,latest_common
@@ -11,6 +12,8 @@ def ask(question):
             raise ValueError('Use 1–300 characters')
         steps.append('extract_entities')
         countries,years=entities(question)
+        steps.append("check_scope")
+        enforce(question,countries)
         steps.append('route_topic')
         metric,score=route(question)
         if not years:
