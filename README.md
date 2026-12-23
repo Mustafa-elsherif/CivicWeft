@@ -8,6 +8,8 @@
 
 اسأل عن استخدام الإنترنت أو الكهرباء أو مياه الشرب أو الصرف الصحي. اختار دولتين أو سنتين للمقارنة، وراجع مصدر كل رقم. لو السنة مش محددة، الأداة بتختار أحدث سنة فيها بيانات للطرفين.
 
+![Arabic dashboard comparing electricity access in Egypt and Kenya](docs/dashboard.png)
+
 A newsroom comparing access to electricity in Egypt and Kenya in 2020 gets **100.00%** and **71.50%**. The reported difference is **−28.50 percentage points** in that order. Each value carries its own country, series, year and provider. A gap in the time series stays visible.
 
 The snapshot spans **16 countries × 4 indicators × 15 years** from 2010 through 2024. National averages cannot describe a neighborhood or explain why access changed.
