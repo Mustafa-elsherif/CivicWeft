@@ -60,7 +60,7 @@ function localize(){
  }
  if(last)show(last);else search();
 }
-$('lang').onclick=()=>{ar=!ar;localize();setupFilters()};
+$('lang').onclick=()=>{ar=!ar;localize();setupFilters();setupRuns()};
 localize();
 
 function setupFilters(){
@@ -88,3 +88,22 @@ $('compare').onclick=()=>{
  $('topic').scrollIntoView({block:'center'});
 };
 setupFilters();
+
+function displayRun(){
+ const c=db.runs.cases[+$('cases').value];
+ $('text').textContent=c.result.text||tr('امتنع النظام عن توليد ملخص.','Generation skipped.');
+ $('latency').textContent=c.result.mode+' · '+c.ms+' ms · '+db.runs.model;
+ const trace=$('trace');trace.replaceChildren();
+ c.report.evidence.forEach((e,i)=>{
+  const a=add(trace,'a','['+(i+1)+'] '+e.id);a.href=e.url;a.dir='ltr';a.target='_blank';a.rel='noopener noreferrer';
+ });
+}
+function setupRuns(){
+ $('cases').replaceChildren();
+ db.runs.cases.forEach((c,i)=>$('cases').add(new Option(c.question,i)));
+ $('cases').value=ar?'1':'0';
+ $('cases').setAttribute('aria-label',tr('تشغيل مسجّل','Recorded example'));
+ displayRun();
+}
+$('cases').onchange=displayRun;
+setupRuns();
