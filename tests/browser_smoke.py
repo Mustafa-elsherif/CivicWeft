@@ -15,6 +15,7 @@ def exercise(page, width):
     assert not errors, errors
     assert page.evaluate('document.documentElement.scrollWidth') <= width
     assert '71.50%' in page.inner_text('#stats')
+    assert page.locator("#chart text").first.evaluate("(node) => node.getBBox().x >= 0")
     assert page.locator('#citations a').count()==2
     page.click('#lang')
     assert page.locator('html').get_attribute('dir')=='ltr'
