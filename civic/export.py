@@ -17,6 +17,6 @@ if __name__=='__main__':
     for name in ('probes','challenge'):
         for q,_ in json.loads((ROOT/f'data/{name}.json').read_text()):
             result=ask(q)
-            probes.append(dict(q=q,score=max(scores(q).values()),status=result['status'],
+            probes.append(dict(q=q,score=round(max(scores(q).values()),12),status=result['status'],
                                ids=[d['id'] for d in result['evidence']]))
     write(ROOT/'tests/cases.json',probes)
