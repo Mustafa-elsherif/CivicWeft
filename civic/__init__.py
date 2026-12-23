@@ -12,4 +12,4 @@ YEARS = range(CAT['years'][0],CAT['years'][1]+1)
 def source(metric, country):
     if country not in COUNTRIES:
         raise ValueError('Unknown country')
-    return 'https://data.worldbank.org/indicator/'+INDICATORS[metric]['id']+'?locations='+country
+    return 'https://data.worldbank.org/indicator/'+INDICATORS[metric]['id']+'?locations='+CAT['iso2'][country]
