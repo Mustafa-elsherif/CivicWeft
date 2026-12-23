@@ -60,5 +60,31 @@ function localize(){
  }
  if(last)show(last);else search();
 }
-$('lang').onclick=()=>{ar=!ar;localize()};
+$('lang').onclick=()=>{ar=!ar;localize();setupFilters()};
 localize();
+
+function setupFilters(){
+ const values={metric:'internet',first:'EGY',second:'JOR',year:'2024'};
+ for(const id of Object.keys(values))if($(id))values[id]=$(id).value;
+ $('controls').replaceChildren();
+ function field(id,label,options){
+  const group=add($('controls'),'label',label);
+  const select=add(group,'select','');select.id=id;
+  options.forEach(([key,text])=>select.add(new Option(text,key)));
+  select.value=values[id];
+ }
+ const options=Object.keys(db.catalog.countries).map(code=>[code,country(code)]);
+ field('metric',tr('المؤشر','Indicator'),Object.keys(db.catalog.indicators).map(k=>[k,indicator(k)]));
+ field('first',tr('الدولة الأولى','First country'),options);
+ field('second',tr('الدولة الثانية','Second country'),[['',tr('بدون مقارنة','Single country')],...options]);
+ field('year',tr('السنة','Year'),[['latest',tr('آخر سنة مشتركة','Latest common year')],...Array.from({length:15},(_,i)=>[2024-i,2024-i])]);
+}
+$('compare').onclick=()=>{
+ const countries=[...new Set([$('first').value,$('second').value].filter(Boolean))];
+ const yr=$('year').value;
+ const m=$('metric').value;
+ $('q').value=[indicator(m),...countries.map(country),yr==='latest'?tr('أحدث','latest'):yr].join(' ');
+ show(retrieve(db,countries,m,yr==='latest'?[]:[+yr]));
+ $('topic').scrollIntoView({block:'center'});
+};
+setupFilters();
