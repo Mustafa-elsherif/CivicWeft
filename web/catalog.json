@@ -1,0 +1,15 @@
+{
+  "countries": {
+    "EGY":["Egypt","مصر"],"MAR":["Morocco","المغرب"],"TUN":["Tunisia","تونس"],"JOR":["Jordan","الأردن"],
+    "LBN":["Lebanon","لبنان"],"DZA":["Algeria","الجزائر"],"SDN":["Sudan","السودان"],"IRQ":["Iraq","العراق"],
+    "SAU":["Saudi Arabia","السعودية"],"ARE":["United Arab Emirates","الإمارات"],"KEN":["Kenya","كينيا"],"ETH":["Ethiopia","إثيوبيا"],
+    "IND":["India","الهند"],"BRA":["Brazil","البرازيل"],"ZAF":["South Africa","جنوب أفريقيا"],"PAK":["Pakistan","باكستان"]
+  },
+  "indicators": {
+    "internet":{"id":"IT.NET.USER.ZS","en":"Individuals using the Internet","ar":"الأفراد المستخدمون للإنترنت","provider":"ITU"},
+    "electricity":{"id":"EG.ELC.ACCS.ZS","en":"Access to electricity","ar":"الحصول على الكهرباء","provider":"World Bank and partners"},
+    "water":{"id":"SH.H2O.BASW.ZS","en":"At least basic drinking water services","ar":"خدمات مياه الشرب الأساسية على الأقل","provider":"WHO / UNICEF JMP"},
+    "sanitation":{"id":"SH.STA.BASS.ZS","en":"At least basic sanitation services","ar":"خدمات الصرف الصحي الأساسية على الأقل","provider":"WHO / UNICEF JMP"}
+  },
+  "years":[2010,2024]
+}
