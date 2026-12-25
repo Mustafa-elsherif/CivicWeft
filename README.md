@@ -28,6 +28,8 @@ Open [localhost](http://127.0.0.1:8080). The browser runs the router and retriev
 
 ## How a question becomes a brief
 
+![How it works. Question: Arabic or English. Countries and years are found first. Topic: A trained classifier picks the indicator (Out of scope: refused). Lookup: The exact cell, aligned to the latest shared year (No data: the gap is shown). Arithmetic: Differences are worked out before any text is written. Answer: An approved wording, with country, series, year and provider.](docs/diagrams/how-it-works.webp)
+
 1. Normalize text, resolve countries and years, and reject unsupported comparisons.
 2. Classify character n-grams with TF-IDF and balanced logistic regression trained on 84 authored phrases. Python and JavaScript share JSON weights and scope rules.
 3. Retrieve exact indicator cells. Align the latest shared year when needed. Compute changes in Python or JavaScript before generating text.
